@@ -1,0 +1,255 @@
+2025-11-23 08:12:58 | code=311890 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('311890', 'C128')
+#2 {main}
+
+2025-11-23 08:14:19 | code=574075 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('574075', 'C128')
+#2 {main}
+
+2025-11-23 08:14:19 | code=311890 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('311890', 'C128')
+#2 {main}
+
+2025-11-23 08:14:19 | code=936817 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('936817', 'C128')
+#2 {main}
+
+2025-11-23 08:14:19 | code=786167 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('786167', 'C128')
+#2 {main}
+
+2025-11-23 08:14:19 | code=592490 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('592490', 'C128')
+#2 {main}
+
+2025-11-23 08:14:19 | code=530754 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('530754', 'C128')
+#2 {main}
+
+2025-11-23 08:14:19 | code=418522 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('418522', 'C128')
+#2 {main}
+
+2025-11-23 08:14:19 | code=718896 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('718896', 'C128')
+#2 {main}
+
+2025-11-23 08:19:57 | code=311890 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('311890', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=311890 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('311890', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=574075 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('574075', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=530754 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('530754', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=936817 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('936817', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=592490 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('592490', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=718896 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('718896', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=418522 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('418522', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=786167 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('786167', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=311890 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('311890', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=530754 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('530754', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=574075 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('574075', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=418522 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('418522', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=718896 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('718896', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=592490 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('592490', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=936817 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('936817', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=786167 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('786167', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=574075 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('574075', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=530754 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('530754', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=311890 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('311890', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=718896 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('718896', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=418522 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('418522', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=592490 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('592490', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=936817 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('936817', 'C128')
+#2 {main}
+
+2025-11-23 08:20:00 | code=786167 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('786167', 'C128')
+#2 {main}
+
+2025-11-23 08:20:01 | code=311890 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('311890', 'C128')
+#2 {main}
+
+2025-11-23 08:20:01 | code=574075 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('574075', 'C128')
+#2 {main}
+
+2025-11-23 08:20:01 | code=530754 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('530754', 'C128')
+#2 {main}
+
+2025-11-23 08:20:01 | code=718896 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('718896', 'C128')
+#2 {main}
+
+2025-11-23 08:20:01 | code=592490 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('592490', 'C128')
+#2 {main}
+
+2025-11-23 08:20:01 | code=418522 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('418522', 'C128')
+#2 {main}
+
+2025-11-23 08:20:01 | code=936817 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('936817', 'C128')
+#2 {main}
+
+2025-11-23 08:20:01 | code=786167 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('786167', 'C128')
+#2 {main}
+
+2025-11-23 08:20:02 | code=311890 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(20): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('311890', 'C128')
+#2 {main}
+
+2025-11-23 08:25:05 | code=718896 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(24): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('718896', 'C128')
+#2 {main}
+
+2025-11-23 08:25:05 | code=574075 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(24): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('574075', 'C128')
+#2 {main}
+
+2025-11-23 08:25:05 | code=311890 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(24): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('311890', 'C128')
+#2 {main}
+
+2025-11-23 08:25:05 | code=530754 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(24): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('530754', 'C128')
+#2 {main}
+
+2025-11-23 08:25:05 | code=592490 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(24): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('592490', 'C128')
+#2 {main}
+
+2025-11-23 08:25:05 | code=418522 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(24): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('418522', 'C128')
+#2 {main}
+
+2025-11-23 08:25:05 | code=936817 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(24): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('936817', 'C128')
+#2 {main}
+
+2025-11-23 08:25:05 | code=786167 | Neither gd-lib or imagick are installed!
+#0 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\vendor\picqer\php-barcode-generator\src\BarcodeGeneratorPNG.php(26): Picqer\Barcode\Renderers\PngRenderer->__construct()
+#1 C:\xampp\htdocs\Point-of-Sale-and-Inventory-Management-System\functions\barcode.php(24): Picqer\Barcode\BarcodeGeneratorPNG->getBarcode('786167', 'C128')
+#2 {main}
+

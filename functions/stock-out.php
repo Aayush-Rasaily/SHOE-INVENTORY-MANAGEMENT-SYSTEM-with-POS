@@ -33,6 +33,38 @@ $stmt->bindParam(':product_code', $product_id);
 $stmt->bindParam(':stock_out', $qty);
 $stmt->execute();
 
+// Insert into product_history (if table exists)
+try {
+    $colRes = $db->query("SHOW TABLES LIKE 'product_history'");
+    if ($colRes && $colRes->rowCount() > 0) {
+        $ph = $db->prepare('INSERT INTO product_history (product_id, product_name, barcode, size, qty_changed, previous_qty, updated_qty, action_type, done_by, created_at) VALUES (:product_id, :product_name, :barcode, :size, :qty_changed, :previous_qty, :updated_qty, :action_type, :done_by, NOW())');
+        // fetch product info for name/size/barcode
+        $p = $db->prepare('SELECT product_name, size, barcode FROM products WHERE id = :product_id');
+        $p->bindParam(':product_id', $product_id);
+        $p->execute();
+        $prod = $p->fetch(PDO::FETCH_ASSOC);
+        $product_name = $prod['product_name'] ?? '';
+        $size_val = $prod['size'] ?? '';
+        $barcode_val = $prod['barcode'] ?? '';
+        $previous_qty = $current_qty;
+        $updated_qty = $new_qty;
+        $action = 'Stock-Out';
+        $done_by = isset($_SESSION['username']) ? $_SESSION['username'] : null;
+        $ph->bindParam(':product_id', $product_id);
+        $ph->bindParam(':product_name', $product_name);
+        $ph->bindParam(':barcode', $barcode_val);
+        $ph->bindParam(':size', $size_val);
+        $ph->bindParam(':qty_changed', $qty);
+        $ph->bindParam(':previous_qty', $previous_qty);
+        $ph->bindParam(':updated_qty', $updated_qty);
+        $ph->bindParam(':action_type', $action);
+        $ph->bindParam(':done_by', $done_by);
+        $ph->execute();
+    }
+} catch (Exception $e) {
+    // non-fatal: ignore
+}
+
 
 // Check if the update was successful
 if ($stmt->rowCount() > 0) {

@@ -1,5 +1,9 @@
 <?php
-session_start();
+// Start session only if not already started to avoid 'session_start()' notices
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
 // Check if the user is logged in
 if (!isset($_SESSION['username'])) {
     // The user is not logged in, redirect to the login page
