@@ -134,7 +134,7 @@ This project is made for **department-level academic purpose** for expo/presenta
 
 ## 👨‍💻 Developed By
 **Aayush**  
-2nd Year – Department of AIML  
+3rd Year – Department of AIDS  
 CMR Institute of Technology  
 
 ---
